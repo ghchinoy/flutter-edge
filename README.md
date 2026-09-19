@@ -7,6 +7,8 @@ A real-time on-device vision classifier for Flutter that lets you teach, classif
 [![Platform](https://img.shields.io/badge/Platforms-macOS%20|%20Android%20|%20iOS-4E73DF)](#platform-support)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
+> **Disclaimer:** This is an independent project and is not an official Google product or project.
+
 ---
 
 ## Installation
@@ -143,13 +145,7 @@ Comprehensive documentation is available in the [`docs/`](docs/) directory:
 
 ## Contributing
 
-Pull requests are welcome! For major architectural changes or new feature proposals, please open an issue first to discuss what you would like to change.
-
-Please ensure all tests pass and `flutter analyze` reports zero issues before submitting PRs:
-
-```bash
-flutter analyze && flutter test
-```
+This project is not currently accepting Pull Requests. However, feedback, feature ideas, and bug reports are very welcome! If you encounter an issue or have a question, please feel free to open a [GitHub Issue](https://github.com/ghchinoy/flutter-edge/issues).
 
 ---
 
