@@ -1,0 +1,116 @@
+# ==============================================================================
+# Compiled Native Binaries & Shared Libraries
+# ==============================================================================
+*.dylib
+*.so
+*.so.*
+*.dll
+*.a
+*.o
+*.obj
+*.exe
+*.bin
+*.out
+*.app
+*.framework
+*.ipa
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.jar
+*.war
+*.ear
+*.pyc
+*.pyo
+
+# Machine Learning Binary Model Weights
+# (Uncomment below if model weights are managed via Git LFS or remote storage)
+# *.tflite
+# *.onnx
+
+# ==============================================================================
+# Flutter / Dart Build Artifacts & Caches
+# ==============================================================================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub/
+.pub-cache/
+/build/
+/coverage/
+**/doc/api/
+.widget_preview/
+migrate_working_dir/
+**/ios/Flutter/.last_build_id
+
+# Symbolication & Obfuscation
+app.*.symbols
+app.*.map.json
+
+# ==============================================================================
+# Android Build Artifacts & Gradle
+# ==============================================================================
+.gradle/
+**/android/.gradle/
+**/android/captures/
+**/android/app/build/
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/android/local.properties
+**/android/.cxx/
+**/android/**/GeneratedPluginRegistrant.java
+**/key.properties
+**/*.keystore
+**/*.jks
+
+# ==============================================================================
+# iOS & macOS Build Artifacts & CocoaPods
+# ==============================================================================
+**/Pods/
+**/.symlinks/
+**/DerivedData/
+**/xcuserdata/
+**/*.xcuserdatad/
+**/dgph
+*.mode1v3
+*.mode2v3
+*.moved-aside
+*.pbxuser
+*.perspectivev3
+**/Flutter/ephemeral/
+**/Flutter/flutter_assets/
+**/Flutter/App.framework
+**/Flutter/Flutter.framework
+**/Flutter/Flutter.podspec
+**/Flutter/Generated.xcconfig
+**/Flutter/flutter_export_environment.sh
+**/Runner/GeneratedPluginRegistrant.*
+
+# ==============================================================================
+# Operating System & IDE Artifacts
+# ==============================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Logs & Temporary Files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
